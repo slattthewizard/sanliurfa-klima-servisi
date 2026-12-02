@@ -5,7 +5,7 @@ keyword: "klima dış ünite kılıfı"
 keywords: "klima dış ünite kılıfı kullanılır mı, klima dış ünite örtüsü, kışın klima dış ünite kapatılır mı, klima dış ünite koruma, klima dış ünite yağmur koruması, klima dış ünite kar"
 date: "2026-12-01"
 slug: "klima-dis-unite-kilifi"
-published: false
+published: true
 publishDate: "2026-12-01"
 ---
 
