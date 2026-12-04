@@ -5,7 +5,7 @@ keyword: "klima sürekli açık kalırsa ne olur"
 keywords: "klima sürekli açık kalırsa bozulur mu, klima sürekli açık mı kalmalı, klima sürekli açık kalırsa ne kadar elektrik harcar, inverter klima sürekli açık, klima aç kapa, klima 24 saat açık"
 date: "2026-12-04"
 slug: "klima-surekli-acik-kalirsa-ne-olur"
-published: false
+published: true
 publishDate: "2026-12-04"
 ---
 
