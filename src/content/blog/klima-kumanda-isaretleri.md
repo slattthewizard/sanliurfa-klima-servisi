@@ -5,7 +5,7 @@ keyword: "klima kumanda işaretleri anlamları"
 keywords: "klima kumanda simgeleri, klima kumandası kar tanesi güneş damla, klima kumanda tuşları ne işe yarar, klima turbo tuşu, klima swing tuşu, klima I FEEL ne demek"
 date: "2026-12-07"
 slug: "klima-kumanda-isaretleri"
-published: false
+published: true
 publishDate: "2026-12-07"
 ---
 
