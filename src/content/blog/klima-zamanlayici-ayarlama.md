@@ -5,7 +5,7 @@ keyword: "klima zamanlayıcı ayarlama"
 keywords: "klima zamanlayıcı iptal etme, klima zamanlayıcı ne işe yarar, klima timer on timer off, klima timer nasıl ayarlanır, klima zamanlayıcı uyku modu farkı, klima kendiliğinden kapanıyor"
 date: "2026-12-10"
 slug: "klima-zamanlayici-ayarlama"
-published: false
+published: true
 publishDate: "2026-12-10"
 ---
 
