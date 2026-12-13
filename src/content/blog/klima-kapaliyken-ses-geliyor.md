@@ -5,7 +5,7 @@ keyword: "klima kapalıyken ses gelmesi"
 keywords: "klima kapalıyken tık tık ses, klima kapalıyken dış ünite çalışıyor, klima kapalıyken su akıtır mı, klima kapalıyken kendi kendine çalışıyor, klima kapalıyken çıtırtı, klima kapalıyken fan dönüyor"
 date: "2026-12-13"
 slug: "klima-kapaliyken-ses-geliyor"
-published: false
+published: true
 publishDate: "2026-12-13"
 ---
 
