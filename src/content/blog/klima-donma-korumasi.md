@@ -5,7 +5,7 @@ keyword: "klima donma koruması nedir"
 keywords: "klima donma koruması, klima buzlanma koruması, klima boş ev ısıtma, klima donma korumalı ısıtma, klima dış ünite buz, klima defrost"
 date: "2026-12-16"
 slug: "klima-donma-korumasi"
-published: false
+published: true
 publishDate: "2026-12-16"
 ---
 
