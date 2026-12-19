@@ -5,7 +5,7 @@ keyword: "klima kapasitör arızası nasıl anlaşılır"
 keywords: "klima kapasitör ne işe yarar, kapasitör değişimi, klima dış ünite fan dönmüyor, klima kompresör vızıldıyor, klima kapasitör şişmesi, klima çalışmıyor kapasitör"
 date: "2026-12-19"
 slug: "klima-kapasitor-arizasi"
-published: false
+published: true
 publishDate: "2026-12-19"
 ---
 
