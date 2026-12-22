@@ -5,7 +5,7 @@ keyword: "klima fan çalışıyor kompresör çalışmıyor"
 keywords: "klima kompresör çalışmıyor, klima dış ünite çalışmıyor, klima üflüyor ama soğutmuyor, klima kompresör devreye girmiyor, klima kompresör gecikmesi, klima kompresör arızası"
 date: "2026-12-22"
 slug: "klima-kompresor-calismiyor"
-published: false
+published: true
 publishDate: "2026-12-22"
 ---
 
